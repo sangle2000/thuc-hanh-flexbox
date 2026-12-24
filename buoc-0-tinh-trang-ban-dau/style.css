@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.content {
+  padding: 24px;
+}
+
+.menu {
+  background: #eceff1;
+}
+
+.menu a {
+  padding: 12px 20px;
+  background: #37474f;
+  color: #fff;
+  text-decoration: none;
+  white-space: nowrap;
+  display: block;
+  margin-left: 37px;
+}
